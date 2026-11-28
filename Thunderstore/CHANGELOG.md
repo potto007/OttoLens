@@ -2,6 +2,10 @@
 
 All notable changes to OttoLens.
 
+## 1.0.10
+
+- Rebuilt against Valheim 1.0.31. Every Harmony patch target still resolves in this build, and nothing else changed.
+
 ## 1.0.9
 
 - Rebuilt against Valheim 1.0.21. Every Harmony patch target still resolves in this build, and nothing else changed.
